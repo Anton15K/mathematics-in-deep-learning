@@ -1,0 +1,31 @@
+type: marketplace
+title: Mathematics in Deep Learning
+language: English
+summary: |-
+  <p>Learn the mathematics behind deep learning, and see it work in code.</p>
+  <p>This course holds the mathematical foundations of deep learning that are important to know. Every idea comes with exercises, so you do not only read the math, you use it.</p>
+  <p>Tasks are quizzes, derivations and Python exercises with NumPy and PyTorch. You should know basic Python and the calculus from a first university year.</p>
+  <p>Author: Mikhail Romanov, JetBrains. Found a bug or a typo, or have an idea for the course? Write to <a href="mailto:romanov.michael.v@gmail.com">romanov.michael.v@gmail.com</a>.</p>
+programming_language: Python
+programming_language_version: 3.12
+environment: unittest
+content:
+  - Calculus
+  - Linear Algebra
+  - Probability
+  - Training a Network
+additional_files:
+  - name: requirements.txt
+  - name: utils/hidden.py
+  - name: utils/__init__.py
+  - name: utils/cards.py
+  - name: utils/checker.py
+  - name: utils/nb_executor.py
+  - name: utils/run_checks.py
+  - name: utils/prepublish.py
+mode: Study
+vendor:
+  name: JetBrains s.r.o.
+  url: https://plugins.jetbrains.com/vendor/JetBrains
+feedback_link: https://plugins.jetbrains.com/plugin/33838-mathematics-in-deep-learning/reviews
+yaml_version: 6
